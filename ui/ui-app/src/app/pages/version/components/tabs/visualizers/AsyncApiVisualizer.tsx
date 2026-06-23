@@ -1,14 +1,19 @@
 import { FunctionComponent } from "react";
+import AsyncApiComponent from "@asyncapi/react-component";
+import "@asyncapi/react-component/styles/default.min.css";
+import "./AsyncApiVisualizer.css";
 
 export type AsyncApiVisualizerProps = {
     spec: any;
 };
 
 
-export const AsyncApiVisualizer: FunctionComponent<AsyncApiVisualizerProps> = (/* props: AsyncApiVisualizerProps */) => {
+export const AsyncApiVisualizer: FunctionComponent<AsyncApiVisualizerProps> = (props: AsyncApiVisualizerProps) => {
 
     return (
-        <h1>Not yet implemented (AsyncAPI)</h1>
+        <div className="asyncapi-visualizer">
+            <AsyncApiComponent schema={props.spec} config={{ show: { sidebar: true } }} />
+        </div>
     );
 
 };
