@@ -42,7 +42,7 @@ export const App: FunctionComponent<object> = () => {
     return (
         <>
             <If condition={contentType === ContentType.OPENAPI}>
-                <RedocStandalone spec={content} />
+                <RedocStandalone definition={content} />
             </If>
         </>
     );
